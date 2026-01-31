@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weylandts Na Lobi | Héritage Durable</title>
+    
+    <!-- 1. On charge les polices Google (Luxe) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+    <!-- 2. On charge Tailwind directement (Sans installation) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- 3. Configuration des couleurs "Weylandts" -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        beige: '#F0EBE5',
+                        brown: {
+                            dark: '#3E2F28',
+                            light: '#8C7B6C',
+                            texture: '#594A42',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Lato', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Quelques ajustements pour la fluidité */
+        html { scroll-behavior: smooth; }
+        body { background-color: #F0EBE5; color: #3E2F28; }
+        .text-shadow { text-shadow: 0 4px 6px rgba(0,0,0,0.3); }
+    </style>
+</head>
+<body class="antialiased overflow-x-hidden text-base leading-relaxed">
+
+    <!-- === HEADER (Menu Transparent) === -->
+    <header class="absolute top-0 left-0 right-0 z-50 w-full pt-8 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <a href="#" class="text-2xl md:text-3xl font-serif font-bold text-white tracking-widest uppercase drop-shadow-md hover:opacity-80 transition-opacity">
+                Weylandts Na Lobi
+            </a>
+            <div class="w-16 h-[1px] bg-white/50 mx-auto mt-3"></div>
+        </div>
+    </header>
+
+    <!-- === HERO SECTION (Plein Écran) === -->
+    <section class="relative w-full h-screen flex items-center justify-center overflow-hidden bg-[#3E2F28]">
+        <!-- Image de fond -->
+        <div class="absolute inset-0 w-full h-full">
+            <img aria-hidden="true"
+                src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=2000&auto=format&fit=crop" 
+                alt="Salon Luxe" 
+                class="w-full h-full object-cover"
+            />
+            <!-- Filtre sombre -->
+            <div class="absolute inset-0 bg-gradient-to-b from-black/60 via-black/20 to-black/60"></div>
+        </div>
+
+        <!-- Texte -->
+        <div class="relative z-10 text-center px-4 mt-16 max-w-5xl animate-fade-in">
+            <p class="text-white/90 text-xs md:text-sm tracking-[0.3em] uppercase mb-8 font-sans border-b border-white/30 inline-block pb-2">
+                Collection 2025 • Lubumbashi
+            </p>
+
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-serif text-white mb-8 leading-tight text-shadow">
+                Élégance <br /> 
+                <span class="italic font-light opacity-90">Intemporelle</span>
+            </h1>
+
+            <p class="text-white/90 text-lg md:text-xl font-serif italic tracking-wide mb-10">
+                Héritage Durable & Matériaux Nobles
+            </p>
+
+            <a href="#collections" class="inline-block border border-white text-white px-8 py-3 text-xs uppercase tracking-widest hover:bg-white hover:text-[#3E2F28] transition-all duration-300">
+                Découvrir la collection
+            </a>
+        </div>
+    </section>
+
+    <!-- === COLLECTIONS === -->
+    <section id="collections" class="py-24 px-6 bg-beige">
+        <!-- Titre -->
+        <div class="max-w-5xl mx-auto flex items-center justify-center gap-4 mb-16">
+            <div class="h-[1px] w-full bg-[#3E2F28]/20"></div>
+            <h2 class="text-3xl font-serif text-[#3E2F28] whitespace-nowrap px-4">
+                Nos Univers
+            </h2>
+            <div class="h-[1px] w-full bg-[#3E2F28]/20"></div>
+        </div>
+
+        <!-- Grille Images -->
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Item 1 -->
+            <div class="group relative h-96 overflow-hidden cursor-pointer shadow-lg">
+                <img aria-hidden="true" src="https://images.unsplash.com/photo-1550226891-ef816aed4a98?w=800&q=80" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 sepia-[0.2]" alt="Salon">
+                <div class="absolute bottom-0 w-full bg-[#3E2F28]/90 py-4 text-center">
+                    <span class="text-white font-serif tracking-wide">Le Salon</span>
+                </div>
+            </div>
+            <!-- Item 2 -->
+            <div class="group relative h-96 overflow-hidden cursor-pointer shadow-lg">
+                <img aria-hidden="true" src="https://images.unsplash.com/photo-1604578762246-41134e37f9cc?w=800&q=80" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 sepia-[0.2]" alt="Salle à manger">
+                <div class="absolute bottom-0 w-full bg-[#3E2F28]/90 py-4 text-center">
+                    <span class="text-white font-serif tracking-wide">Salle à Manger</span>
+                </div>
+            </div>
+            <!-- Item 3 -->
+            <div class="group relative h-96 overflow-hidden cursor-pointer shadow-lg">
+                <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=800&q=80" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 sepia-[0.2]" alt="Déco">
+                <div class="absolute bottom-0 w-full bg-[#3E2F28]/90 py-4 text-center">
+                    <span class="text-white font-serif tracking-wide">Décoration</span>
+                </div>
+            </div>
+            <!-- Item 4 -->
+            <div class="group relative h-96 overflow-hidden cursor-pointer shadow-lg">
+                <img src="https://images.unsplash.com/photo-1505693416388-b0346efee539?w=800&q=80" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 sepia-[0.2]" alt="Chambre">
+                <div class="absolute bottom-0 w-full bg-[#3E2F28]/90 py-4 text-center">
+                    <span class="text-white font-serif tracking-wide">Literie & Bain</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- === STORY / MANIFESTO (Partie Sombre) === -->
+    <section class="relative py-24 px-6 bg-[#594A42] text-white overflow-hidden">
+        <!-- Fond texturé simulé -->
+        <div class="absolute inset-0 opacity-10" style="background-image: url('https://www.transparenttextures.com/patterns/wood-pattern.png');"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+            <!-- Texte -->
+            <div>
+                <span class="text-[#8C7B6C] text-xs font-bold uppercase tracking-widest mb-4 block">Notre Philosophie</span>
+                <h2 class="text-4xl md:text-5xl font-serif mb-6 leading-tight">
+                    Vivre Demain, <br /> Aujourd'hui
+                </h2>
+                <div class="w-20 h-1 bg-white/20 mb-8"></div>
+                <p class="text-white/80 text-lg mb-8 font-light leading-relaxed">
+                    Chez Weylandts Na Lobi, nous croyons que chaque meuble a une âme. 
+                    Nous fuyons l'éphémère pour nous concentrer sur des pièces qui se patinent, 
+                    qui vivent et qui racontent une histoire.
+                </p>
+                <p class="text-2xl font-serif italic text-[#8C7B6C]">
+                    Na Lobi — L'héritage du bel objet.
+                </p>
+            </div>
+            <!-- Image -->
+            <div class="h-96 w-full relative group">
+                <div class="absolute inset-0 border-2 border-[#8C7B6C] transform translate-x-4 translate-y-4 transition-transform group-hover:translate-x-2 group-hover:translate-y-2"></div>
+                <img 
+                    src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=800" 
+                    alt="Chaise artisanale" 
+                    class="w-full h-full object-cover shadow-2xl relative z-10"
+                />
+            </div>
+        </div>
+    </section>
+
+    <!-- === CTA WHATSAPP === -->
+    <section class="py-20 bg-beige text-center">
+        <h3 class="text-3xl font-serif text-[#3E2F28] mb-4">Un projet d'aménagement ?</h3>
+        <p class="text-[#594A42] mb-8">Nos experts sont disponibles pour vous conseiller.</p>
+
+        <a href="https://wa.me/243000000000?text=Bonjour%20Weylandts%20Na%20Lobi,%20je%20souhaite%20des%20informations%20sur%20vos%20collections." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 bg-[#25D366] text-white px-8 py-4 rounded-full font-bold shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+            <!-- Icône WhatsApp SVG -->
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.463 1.065 2.876 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+            Discuter sur WhatsApp
+        </a>
+    </section>
+
+    <!-- === FOOTER === -->
+    <footer class="bg-[#3E2F28] text-white/60 py-12 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h3 class="text-2xl font-serif text-white mb-6">Weylandts Na Lobi</h3>
+            <div class="flex justify-center gap-8 text-xs uppercase tracking-widest font-bold mb-8">
+                <a href="#" class="hover:text-white transition">Instagram</a>
+                <a href="#" class="hover:text-white transition">Facebook</a>
+                <a href="#" class="hover:text-white transition">Email</a>
+            </div>
+            <p class="text-xs font-light">© 2026 Weylandts Na Lobi. Lubumbashi, RDC.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
